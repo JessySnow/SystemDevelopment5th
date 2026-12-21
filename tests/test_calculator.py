@@ -2,8 +2,8 @@
 Test suite for the Calculator class.
 """
 
-import pytest
 from calculator.calculator import Calculator
+import pytest
 
 
 class TestAddition:
