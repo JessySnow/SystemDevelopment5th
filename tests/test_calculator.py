@@ -409,6 +409,3 @@ class TestDivision:
         # Act & Assert
         with pytest.raises(ValueError, match="Cannot divide by zero"):
             calc.divide(a, b)
-
-
-
